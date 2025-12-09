@@ -1,0 +1,39 @@
+@media (max-width:1280px){
+.q_ac, .q_ac1, .q_ac2, .q_ac3, .q_ac4{width: 17.5% !important;}
+
+}
+
+@media (min-width: 1024px) and (max-width: 1100px){
+.q_ac, .q_ac1, .q_ac2, .q_ac3, .q_ac4{width: 16.8% !important;}	
+}
+
+
+
+@media (min-width: 768px) and (max-width: 1023px){
+.q_ac, .q_ac1, .q_ac2, .q_ac3, .q_ac4{width: 16.5% !important; min-height:95px;}	
+
+	
+}
+
+
+@media (min-width: 640px) and (max-width: 768px){
+.q_ac, .q_ac1, .q_ac2, .q_ac3, .q_ac4{width: 18.2% !important; margin: 0 5px !important; min-height:140px;}
+.master{left:250px !important;}	
+.notifi_menu{right:250px !important;}	
+	
+}
+
+
+@media (min-width: 480px) and (max-width: 639px){
+.q_ac, .q_ac1, .q_ac2, .q_ac3, .q_ac4{width: 94% !important;}		
+	
+	
+}
+
+
+@media (min-width: 320px) and (max-width: 479px){
+.q_ac, .q_ac1, .q_ac2, .q_ac3, .q_ac4{width: 92% !important;}	
+	
+}
+
+
